@@ -1,0 +1,1 @@
+Copyright © dev4Aloasfire 2015 Ltd.
